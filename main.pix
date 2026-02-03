@@ -31,6 +31,19 @@
         <Text></Text>
         <_activityFullName>BR.Core.Base.Sleep</_activityFullName>
       </AbstractStep>
+      <AbstractStep z:Id="i5" i:type="ExecutedStep">
+        <Childs />
+        <Id>975bea66-7835-4f48-ba2e-7e2f24c989dd</Id>
+        <Parent z:Ref="i2" />
+        <PropertyValues />
+        <SelectedOptionId i:nil="true" />
+        <AutoCloseMode>None</AutoCloseMode>
+        <EnableStatus>true</EnableStatus>
+        <ExceptionHandlingMode>Default</ExceptionHandlingMode>
+        <RetryCount>-1</RetryCount>
+        <Text></Text>
+        <_activityFullName>BR.Core.Base.Assign</_activityFullName>
+      </AbstractStep>
     </Childs>
     <Id>aad4ddb8-a156-4bff-97dc-cb8d1a7102f3</Id>
     <Parent i:nil="true" />
